@@ -1,0 +1,71 @@
+{
+  "revision": "straight bore raised 2 mm (19 Dec evening)",
+  "stl_watertight": true,
+  "winding_consistent": true,
+  "bodies": 1,
+  "threemf_watertight": true,
+  "bbox_mm": [
+    [
+      -32,
+      -32,
+      0
+    ],
+    [
+      32,
+      32,
+      27.5
+    ]
+  ],
+  "base_mm": [
+    64,
+    64,
+    6
+  ],
+  "corner_radius_mm": 10,
+  "underside": "flat, no pockets",
+  "floor_z_mm": 6,
+  "relief_well_diameter_mm": 16,
+  "relief_depth_mm": 0.6,
+  "relief_groove_mm": [
+    2,
+    0.6
+  ],
+  "bore_diameter_mm": 26.9,
+  "tower_outer_diameter_mm": 40,
+  "radial_wall_mm": 6.55,
+  "slots": 2,
+  "slot_width_mm": 10,
+  "gussets": 2,
+  "gusset_width_mm": 6,
+  "gusset_angle_deg": 45,
+  "gusset_outer_radius_at_base_mm": 29.5,
+  "gusset_top_z_mm": 15.5,
+  "straight_bore_top_z_mm": 25,
+  "straight_bore_depth_mm": 19,
+  "rim_z_mm": 27.5,
+  "total_height_mm": 27.5,
+  "guide_above_floor_mm": 21.5,
+  "funnel_mouth_diameter_mm": 31.9,
+  "reach_below_rim_last_1_5mm_piece_mm": 20,
+  "reach_below_rim_last_1_73mm_piece_mm": 19.8,
+  "sucker_depth_limit_mm": 25,
+  "clearance_mm": [
+    5,
+    5.2
+  ],
+  "capacity_straight_1_5mm": 12,
+  "capacity_straight_1_73mm": 11,
+  "capacity_straight_2_0mm": 9,
+  "full_set_fits": false,
+  "volume_mm3": 36120.9,
+  "overhang_faces_below_45deg": 0,
+  "u1_slice_one": {
+    "time": "1h 2m 0s",
+    "filament_g": 25.47
+  },
+  "u1_slice_pair": {
+    "time": "2h 6m 27s",
+    "filament_g": 51.7
+  },
+  "settings": "U1 0.4, 0.20 Standard, 4 walls, 25% gyroid, ironing top, no supports, PLA SnapSpeed 220/65"
+}

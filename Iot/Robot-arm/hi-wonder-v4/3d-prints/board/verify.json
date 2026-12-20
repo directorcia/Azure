@@ -1,0 +1,86 @@
+{
+ "board.3mf objects": [
+  "Board_Base",
+  "Board_Dark"
+ ],
+ "Board_Base": {
+  "bounds": [
+   [
+    -107.5,
+    -95.0,
+    -0.0
+   ],
+   [
+    107.5,
+    95.0,
+    7.0
+   ]
+  ],
+  "size_xyz": [
+   215.0,
+   190.0,
+   7.0
+  ],
+  "watertight": true,
+  "volume_mm3": 215122.9,
+  "upward_face_Z_levels": [
+   4.0,
+   5.0,
+   6.0,
+   7.0
+  ]
+ },
+ "Board_Dark": {
+  "bounds": [
+   [
+    -98.0,
+    -93.2,
+    4.0
+   ],
+   [
+    98.0,
+    84.0,
+    7.6
+   ]
+  ],
+  "size_xyz": [
+   196.0,
+   177.2,
+   3.6
+  ],
+  "watertight": true,
+  "volume_mm3": 5036.5,
+  "separate_shells": 50,
+  "upward_face_Z_levels": [
+   5.0,
+   7.6
+  ]
+ },
+ "playing field (from surface Z5 vertices) x,y": [
+  196.0,
+  168.0
+ ],
+ "grid + rings": {
+  "shells": 43,
+  "top_Z": 5.0,
+  "proud_of_surface_mm": 0.0
+ },
+ "column labels": {
+  "shells": 7,
+  "top_Z": 7.6,
+  "proud_of_frame_mm": 0.6
+ },
+ "Base/Dark overlap volume_mm3": -0.0,
+ "union volume vs sum (mm3)": [
+  220159.3,
+  220159.3
+ ],
+ "fits U1 270x270 bed": true,
+ "pieces (not printed)": {
+  "diameter_mm": 26,
+  "thickness_mm": 1.5,
+  "piece_top_Z_on_board": 6.5,
+  "cell_clear_width_mm": 28,
+  "note": "grid lines flush, so an off-centre drop lies flat"
+ }
+}
